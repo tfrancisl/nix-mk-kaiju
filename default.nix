@@ -21,8 +21,8 @@ rec {
     };
   };
   package = rec {
-    default = pkgs.callPackage ./packages/kaiju.nix {inherit soloud;};
-    soloud = pkgs.callPackage ./packages/soloud.nix {};
+    default = pkgs.callPackage ./packages/kaiju.nix { inherit soloud; };
+    soloud = pkgs.callPackage ./packages/soloud.nix { };
   };
   default = shells.default;
 }
