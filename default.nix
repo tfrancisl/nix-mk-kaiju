@@ -2,7 +2,7 @@
 let
   sources = import ./npins;
   pkgs = import sources.nixpkgs { };
-
+  kaiju-src = sources.kaiju-src;
 in
 rec {
   shells = {
@@ -21,7 +21,7 @@ rec {
     };
   };
   package = rec {
-    default = pkgs.callPackage ./packages/kaiju.nix { inherit soloud; };
+    default = pkgs.callPackage ./packages/kaiju.nix { inherit soloud kaiju-src;  };
     soloud = pkgs.callPackage ./packages/soloud.nix { };
   };
   default = shells.default;

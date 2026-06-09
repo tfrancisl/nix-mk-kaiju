@@ -1,5 +1,17 @@
 {
   "pins": {
+    "kaiju-src": {
+      "type": "Git",
+      "repository": {
+        "type": "Git",
+        "url": "file:///home/freya/code/kaiju/"
+      },
+      "branch": "fix/soloud-lib-name",
+      "submodules": false,
+      "revision": "09a0ddec7d81123f7ffdf0d4b06340000a2ee339",
+      "url": null,
+      "hash": "sha256-Nrn1229Di3cRN9ocYNvaaXlU3A807exKsqS0EsT3FFg="
+    },
     "nixpkgs": {
       "type": "Channel",
       "name": "nixpkgs-unstable",
